@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <h1>Hi, I'm Anna</h1>
+  <p>Web Developer | Graphic Designer | Creator</p>
+  <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+    View My Work
+  </button>
+</header>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="menu" id="menu">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#design">Design</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="hamburger" id="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I’m a web developer and graphic designer building modern digital experiences.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <div class="project-card">
+      <a class="project-link" href="https://portfolio-xi-one-xmmo0o73vw.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Portfolio project">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Portfolio website layout on a laptop screen">
+        <span class="overlay">
+          <span class="overlay-title">View Project</span>
+          <span class="overlay-desc">Personal portfolio showcasing web and design projects.</span>
+        </span>
+      </a>
+    </div>
+    <h3>Portfolio Website</h3>
+  </div>
+
+  <div class="card">
+    <div class="project-card">
+      <a class="project-link" href="https://vibe-code-hackathon-2.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Hackathon project">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Team coding together during a hackathon">
+        <span class="overlay">
+          <span class="overlay-title">View Project</span>
+          <span class="overlay-desc">Collaborative hackathon build demonstrating rapid prototyping.</span>
+        </span>
+      </a>
+    </div>
+    <h3>Hackathon Project</h3>
+  </div>
+
+  <div class="card">
+    <div class="project-card">
+      <a class="project-link" href="https://progress-tracker-and-daily-plannner.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Progress Tracker project">
+        <img src="https://images.unsplash.com/photo-1519222970733-f546218fa6d7?auto=format&fit=crop&w=1200&q=80" alt="Progress tracker and planning dashboard on a screen">
+        <span class="overlay">
+          <span class="overlay-title">View Project</span>
+          <span class="overlay-desc">Daily planner app for tracking habits and progress.</span>
+        </span>
+      </a>
+    </div>
+    <h3>Progress Tracker</h3>
+  </div>
+</section>
+
+<!-- DESIGN -->
+<section id="design">
+  <h2>Graphic Design</h2>
+
+  <div class="gallery">
+    <img class="gallery-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" data-full="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Graphic design mockups on a desktop">
+    <img class="gallery-img" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=80" data-full="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Branding and layout design portfolio sample">
+    <img class="gallery-img" src="https://images.unsplash.com/photo-1498079022511-d15614cb1c02?auto=format&fit=crop&w=600&q=80" data-full="https://images.unsplash.com/photo-1498079022511-d15614cb1c02?auto=format&fit=crop&w=1200&q=80" alt="Graphic designer working on a creative project">
+    <img class="gallery-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Creative graphic design layout with branding elements">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill"><p>HTML</p><div class="bar"><span data-width="90"></span></div></div>
+  <div class="skill"><p>CSS</p><div class="bar"><span data-width="85"></span></div></div>
+  <div class="skill"><p>JavaScript</p><div class="bar"><span data-width="75"></span></div></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="card contact-card">
+    <p>Send a message or email me directly at <a href="mailto:wairimumaryanne553@gmail.com">wairimumaryanne553@gmail.com</a>.</p>
+
+    <form id="contact-form" class="contact-form" action="https://formsubmit.co/ajax/wairimumaryanne553@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New portfolio message">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="Name" placeholder="Your name" required>
+      <input type="email" name="Email" placeholder="Your email" required>
+      <textarea name="Message" rows="5" placeholder="Your message" required></textarea>
+      <button type="submit">Send Message</button>
+      <div id="contact-status" class="form-status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+  <span class="close" role="button">&times;</span>
+  <img id="lightbox-img" alt="Preview image">
+</div>
+
+<footer>
+  <div class="footer-row">
+    <p>© 2026 Anna</p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/c.hi.p.mu.nk" target="_blank" rel="noopener noreferrer" aria-label="Instagram: c.hi.p.mu.nk">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/chip.munk" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="https://wa.me/0742942392" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
